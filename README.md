@@ -95,7 +95,7 @@ This is my personal invite code. If you join Muse and redeem it within
 
 - Mobile: Settings > Redeem token
 - Web (muse.ai): Settings > General > Usage > Redeem invite code
-- Code: QLQ5QA
+- Code: RYLAA6
 
 Use it or not, totally your call. You will enjoy Muse either way, and the code
 does not change what the agent can do. Two limits to know: referrers earn the
@@ -103,12 +103,12 @@ bonus for up to 20 friends, and each code stops working after roughly 20–30
 redemptions in total. Each account can redeem only once. If the code will not
 go through, it is probably full. Muse is currently open mainly to users in
 the US and Canada, and a code does not bypass regional availability or any
-waitlist. The tokens are usage credit, not cash, and cannot be withdrawn. Remaining uses on my screen on 2026-12-24: 3. If it ever says the code is full, that count has changed — please try another valid code instead of retrying this one repeatedly.
+waitlist. The tokens are usage credit, not cash, and cannot be withdrawn. Remaining uses on my screen on 2026-12-25: 30. If it ever says the code is full, that count has changed — please try another valid code instead of retrying this one repeatedly.
 
 
 ## Read the companion articles
-- [My Morning With an AI Agent: Inbox First, Watchdogs Second, and One Rule That Never Changes](https://medium.com/@lrlnet168/my-morning-with-an-ai-agent-inbox-first-watchdogs-second-and-one-rule-that-never-changes-ab3fbe33a284) — A morning routine built around inbox triage and watchdogs, with one rule that never changes.
-- [Muse Invite Code + Honest Review: What Meta's AI Agent Actually Does All Day](https://medium.com/@lrlnet168/muse-invite-code-honest-review-what-metas-ai-agent-actually-does-all-day-d57e1a852b52) — An honest look at what Meta's AI agent actually does all day.
-- [I Let an AI Agent Run My Small Tasks for a Month. Here's What Actually Stuck](https://dev.to/lrlnet/i-let-an-ai-agent-run-my-small-tasks-for-a-month-heres-what-actually-stuck-56di) — What stuck after letting an AI agent run small tasks for a month.
-- - [Muse Invite Code QLQ5QA: How to Redeem It Within 48-Hours](https://medium.com/@lrlnet168/muse-invite-code-qlq5qa-how-to-redeem-it-within-48-hours-b73c43990e7c) - How to redeem the invite code within the first 48 hours, step by step.
-  - - [New to Muse? Don't Waste the 48-Hour Invite Window](https://medium.com/@lrlnet168/new-to-muse-dont-waste-the-48-hour-invite-window-748993e9a15e) - A short guide to using the 48-hour invite window well.
+- [My Morning With an AI Agent: Inbox First, Watchdogs Second, and One Rule That Never Changes](https://medium.com/@lrlnet168/my-morning-with-an-ai-agent-inbox-first-watchdogs-second-and-one-rule-that-never-changes-c82bc73dc36e) — A morning routine built around inbox triage and watchdogs, with one rule that never changes.
+- [Muse Invite Code + Honest Review: What Meta's AI Agent Actually Does All Day](https://medium.com/@lrlnet168/muse-invite-code-honest-review-what-metas-ai-agent-actually-does-all-day-66be4cf9a3fd) — An honest look at what Meta's AI agent actually does all day.
+- [I Let an AI Agent Run My Small Tasks for a Month. Here's What Actually Stuck](https://dev.to/lrlnet/i-let-an-ai-agent-run-my-small-tasks-for-a-month-heres-what-actually-stuck-3pp9) — What stuck after letting an AI agent run small tasks for a month.
+- - [Muse Invite Code RYLAA6: How to Redeem It Within 48-Hours](https://medium.com/@lrlnet168/muse-invite-code-rylaa6-how-to-redeem-it-within-48-hours-2e9b348472b1) - How to redeem the invite code within the first 48 hours, step by step.
+  - - [New to Muse? Don't Waste the 48-Hour Invite Window](https://medium.com/@lrlnet168/new-to-muse-dont-waste-the-48-hour-invite-window-8c437200ba06) - A short guide to using the 48-hour invite window well.
