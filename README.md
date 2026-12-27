@@ -107,8 +107,8 @@ waitlist. The tokens are usage credit, not cash, and cannot be withdrawn. Remain
 
 
 ## Read the companion articles
-- [My Morning With an AI Agent: Inbox First, Watchdogs Second, and One Rule That Never Changes](https://medium.com/@lrlnet168/my-morning-with-an-ai-agent-inbox-first-watchdogs-second-and-one-rule-that-never-changes-efecae5a926a) — A morning routine built around inbox triage and watchdogs, with one rule that never changes.
-- [Muse Invite Code + Honest Review: What Meta's AI Agent Actually Does All Day](https://medium.com/@lrlnet168/muse-invite-code-honest-review-what-metas-ai-agent-actually-does-all-day-cc4286a6f9fd) — An honest look at what Meta's AI agent actually does all day.
+- [My Morning With an AI Agent: Inbox First, Watchdogs Second, and One Rule That Never Changes](https://medium.com/@lrlnet168/my-morning-with-an-ai-agent-inbox-first-watchdogs-second-and-one-rule-that-never-changes-8b18bfc642c9) — A morning routine built around inbox triage and watchdogs, with one rule that never changes.
+- [Muse Invite Code + Honest Review: What Meta's AI Agent Actually Does All Day](https://medium.com/@lrlnet168/muse-invite-code-honest-review-what-metas-ai-agent-actually-does-all-day-4f6f3475edab) — An honest look at what Meta's AI agent actually does all day.
 - [I Let an AI Agent Run My Small Tasks for a Month. Here's What Actually Stuck](https://dev.to/lrlnet/i-let-an-ai-agent-run-my-small-tasks-for-a-month-heres-what-actually-stuck-4mci) — What stuck after letting an AI agent run small tasks for a month.
 - - [Muse Invite Code WV5VOO: How to Redeem It Within 48-Hours](https://medium.com/@lrlnet168/muse-invite-code-WV5VOO-how-to-redeem-it-within-48-hours-b8cb1d9cd69f) - How to redeem the invite code within the first 48 hours, step by step.
-  - - [New to Muse? Don't Waste the 48-Hour Invite Window](https://medium.com/@lrlnet168/new-to-muse-dont-waste-the-48-hour-invite-window-4643079e72c2) - A short guide to using the 48-hour invite window well.
+  - - [New to Muse? Don't Waste the 48-Hour Invite Window](https://medium.com/@lrlnet168/new-to-muse-dont-waste-the-48-hour-invite-window-087091075a3a) - A short guide to using the 48-hour invite window well.
